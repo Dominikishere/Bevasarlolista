@@ -43,8 +43,15 @@
             </WrapPanel>
 
             <ListBox x:Name="Lista" Height="200" Margin="0,0,0,10" />
-            
-            <WrapPanel Margin="10,0,0,0"
+
+            <WrapPanel Margin="10,0,0,0" >
+                <CheckBox x:Name="AfaJelolo" Content="Áfa 27%"
+                          />
+                <TextBlock Text="Összesen:" FontWeight="Bold"
+                           Margin="20,0,5,0" />
+                <TextBlock x:Name="OsszesenCimke" FontWeight="Bold"
+                           Text="0 Ft" />
+            </WrapPanel>
         </StackPanel>    
     </Grid>
 </Window>
