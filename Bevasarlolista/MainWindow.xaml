@@ -1,0 +1,50 @@
+﻿<Window x:Class="Bevasarlolista.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bevasarlolista"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,10">
+            <WrapPanel Margin="0,0,0,5">
+                <TextBlock Text="Termékek" VerticalAlignment="Center"
+                           Width="60" />
+                <ComboBox Name="TermekValaszto" Width="180">
+                    <ComboBoxItem Content="Kenyért" Tag="650" />
+                    <ComboBoxItem Content="Tej (1L)" Tag="500" />
+                    <ComboBoxItem Content="Tojás" Tag="980" />
+                    <ComboBoxItem Content="Alma (kg)" Tag="600" />
+                    <ComboBoxItem Content="Vaj (250g)" Tag="1000" />
+                </ComboBox>
+
+                <TextBlock Text="Egységár:" Margin="16,0,0,0"
+                           VerticalAlignment="Center" />
+                <TextBlock x:Name="EgysegarMezo" Width="80"
+                           Margin="6,0,0,0" Text="0" />
+                <TextBlock Text="Mennyiség:" Margin="16,0,0,0"
+                           VerticalAlignment="Center" />
+                <TextBlock x:Name="MennyisegMezo" Width="60"
+                           Margin="6,0,0,0" Text="1" />
+                <Button Content="Hozzáadás" Margin="12,0,0,0" />
+            </WrapPanel>
+
+            <WrapPanel>
+                <Button Content="CE (Űrlap törlése)" Margin="0,0,10,0" />
+                <Button Content="Kijelölt törlése" Margin="0,0,10,0" />
+                <Button Content="C (Lista törlése" />
+            </WrapPanel>
+
+            <ListBox x:Name="Lista" Height="200" Margin="0,0,0,10" />
+            
+            <WrapPanel Margin="10,0,0,0"
+        </StackPanel>    
+    </Grid>
+</Window>
